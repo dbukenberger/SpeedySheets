@@ -1,0 +1,7 @@
+file femur2D.obj
+type tri
+fix d -1 -0.485
+flx r 0.335 0.455 0.1
+flx r -0.265 0.3 0.05
+vec -1 -1
+vec 1 1

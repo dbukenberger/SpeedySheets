@@ -1,0 +1,5 @@
+file buddha.msh
+type tet
+fix d -2 -0.4995
+flx d 2 0.4995
+vec 0 0 -1

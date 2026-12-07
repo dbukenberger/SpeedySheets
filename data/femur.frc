@@ -1,0 +1,5 @@
+file femur.msh
+type tet
+fix d -2 -7.5
+flx r 4 -1 6 1
+vec -1 0 -1

@@ -1,0 +1,5 @@
+file bunny.msh
+type tet
+fix d -1 -1.1
+flx r -0.85 0.675 0.385 0.2
+vec 0 -1 0

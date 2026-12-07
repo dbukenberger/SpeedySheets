@@ -1,0 +1,16 @@
+scikit-fem
+numpy
+scipy
+jax
+optax
+meshlib
+trimesh
+drbutil
+
+pypardiso
+mayavi
+polyscope
+libigl
+pyvista
+shapely
+triangle

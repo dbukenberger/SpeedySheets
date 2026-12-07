@@ -1,0 +1,5 @@
+file molar.msh
+type tet
+fix r 0.15 0 -2.2 1
+flx r -0.15 0 2.1 1
+vec 0 0 -1
